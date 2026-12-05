@@ -1,0 +1,268 @@
+{
+  "selected_model": "Gradient Boosting",
+  "selected_threshold": 0.57,
+  "n_test": 1409,
+  "test_churn_rate": 0.2654364797728886,
+  "selected_metrics_tuned_threshold": {
+    "threshold": 0.57,
+    "accuracy": 0.7721788502484032,
+    "precision": 0.5512572533849129,
+    "recall": 0.7620320855614974,
+    "f1": 0.6397306397306397,
+    "roc_auc": 0.8453628355162882,
+    "pr_auc": 0.6570117840665312,
+    "specificity": 0.7758454106280194,
+    "tn": 803,
+    "fp": 232,
+    "fn": 89,
+    "tp": 285,
+    "predicted_positive_rate": 0.36692689850958127
+  },
+  "selected_metrics_default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.7437899219304471,
+    "precision": 0.5109983079526227,
+    "recall": 0.8074866310160428,
+    "f1": 0.6259067357512953,
+    "roc_auc": 0.8453628355162882,
+    "pr_auc": 0.6570117840665312,
+    "specificity": 0.7207729468599033,
+    "tn": 746,
+    "fp": 289,
+    "fn": 72,
+    "tp": 302,
+    "predicted_positive_rate": 0.41944641589779985
+  },
+  "all_models": [
+    {
+      "model": "Logistic Regression",
+      "operating_point": "default_0.5",
+      "threshold": 0.5,
+      "accuracy": 0.7331440738112136,
+      "precision": 0.49830508474576274,
+      "recall": 0.786096256684492,
+      "f1": 0.6099585062240664,
+      "roc_auc": 0.8406055439303521,
+      "pr_auc": 0.6243660712862571,
+      "specificity": 0.7140096618357488,
+      "tn": 739,
+      "fp": 296,
+      "fn": 80,
+      "tp": 294,
+      "predicted_positive_rate": 0.418736692689851
+    },
+    {
+      "model": "Logistic Regression",
+      "operating_point": "tuned_threshold",
+      "threshold": 0.59,
+      "accuracy": 0.7707594038325053,
+      "precision": 0.5517241379310345,
+      "recall": 0.7272727272727273,
+      "f1": 0.6274509803921569,
+      "roc_auc": 0.8406055439303521,
+      "pr_auc": 0.6243660712862571,
+      "specificity": 0.7864734299516908,
+      "tn": 814,
+      "fp": 221,
+      "fn": 102,
+      "tp": 272,
+      "predicted_positive_rate": 0.34989354151880764
+    },
+    {
+      "model": "Decision Tree",
+      "operating_point": "default_0.5",
+      "threshold": 0.5,
+      "accuracy": 0.7537260468417317,
+      "precision": 0.525328330206379,
+      "recall": 0.7486631016042781,
+      "f1": 0.61742006615215,
+      "roc_auc": 0.8364282208271978,
+      "pr_auc": 0.6273330090152593,
+      "specificity": 0.7555555555555555,
+      "tn": 782,
+      "fp": 253,
+      "fn": 94,
+      "tp": 280,
+      "predicted_positive_rate": 0.37828246983676367
+    },
+    {
+      "model": "Decision Tree",
+      "operating_point": "tuned_threshold",
+      "threshold": 0.58,
+      "accuracy": 0.7537260468417317,
+      "precision": 0.525328330206379,
+      "recall": 0.7486631016042781,
+      "f1": 0.61742006615215,
+      "roc_auc": 0.8364282208271978,
+      "pr_auc": 0.6273330090152593,
+      "specificity": 0.7555555555555555,
+      "tn": 782,
+      "fp": 253,
+      "fn": 94,
+      "tp": 280,
+      "predicted_positive_rate": 0.37828246983676367
+    },
+    {
+      "model": "Random Forest",
+      "operating_point": "default_0.5",
+      "threshold": 0.5,
+      "accuracy": 0.7572746628814763,
+      "precision": 0.5288808664259927,
+      "recall": 0.7834224598930482,
+      "f1": 0.6314655172413793,
+      "roc_auc": 0.8444547779586143,
+      "pr_auc": 0.6551368672862795,
+      "specificity": 0.7478260869565218,
+      "tn": 774,
+      "fp": 261,
+      "fn": 81,
+      "tp": 293,
+      "predicted_positive_rate": 0.39318665720369056
+    },
+    {
+      "model": "Random Forest",
+      "operating_point": "tuned_threshold",
+      "threshold": 0.52,
+      "accuracy": 0.7643718949609652,
+      "precision": 0.5394736842105263,
+      "recall": 0.767379679144385,
+      "f1": 0.6335540838852097,
+      "roc_auc": 0.8444547779586143,
+      "pr_auc": 0.6551368672862795,
+      "specificity": 0.7632850241545893,
+      "tn": 790,
+      "fp": 245,
+      "fn": 87,
+      "tp": 287,
+      "predicted_positive_rate": 0.37757274662881474
+    },
+    {
+      "model": "Gradient Boosting",
+      "operating_point": "default_0.5",
+      "threshold": 0.5,
+      "accuracy": 0.7437899219304471,
+      "precision": 0.5109983079526227,
+      "recall": 0.8074866310160428,
+      "f1": 0.6259067357512953,
+      "roc_auc": 0.8453628355162882,
+      "pr_auc": 0.6570117840665312,
+      "specificity": 0.7207729468599033,
+      "tn": 746,
+      "fp": 289,
+      "fn": 72,
+      "tp": 302,
+      "predicted_positive_rate": 0.41944641589779985
+    },
+    {
+      "model": "Gradient Boosting",
+      "operating_point": "tuned_threshold",
+      "threshold": 0.57,
+      "accuracy": 0.7721788502484032,
+      "precision": 0.5512572533849129,
+      "recall": 0.7620320855614974,
+      "f1": 0.6397306397306397,
+      "roc_auc": 0.8453628355162882,
+      "pr_auc": 0.6570117840665312,
+      "specificity": 0.7758454106280194,
+      "tn": 803,
+      "fp": 232,
+      "fn": 89,
+      "tp": 285,
+      "predicted_positive_rate": 0.36692689850958127
+    }
+  ],
+  "feature_importance_top10": [
+    {
+      "feature": "Contract",
+      "importance_mean": 0.08919295254333622,
+      "importance_std": 0.005642778553709155
+    },
+    {
+      "feature": "tenure",
+      "importance_mean": 0.05931605053088431,
+      "importance_std": 0.003938627773037087
+    },
+    {
+      "feature": "InternetService",
+      "importance_mean": 0.009679661060735234,
+      "importance_std": 0.004196720658106202
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance_mean": 0.0070453899609909994,
+      "importance_std": 0.0014521200660742198
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance_mean": 0.005958950114960393,
+      "importance_std": 0.0028591501053370364
+    },
+    {
+      "feature": "TotalCharges",
+      "importance_mean": 0.005017308636234463,
+      "importance_std": 0.002498068947239755
+    },
+    {
+      "feature": "TechSupport",
+      "importance_mean": 0.004427523314991366,
+      "importance_std": 0.0013197873986858855
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance_mean": 0.003405409594667885,
+      "importance_std": 0.0011577507133383783
+    },
+    {
+      "feature": "StreamingMovies",
+      "importance_mean": 0.002143945852385787,
+      "importance_std": 0.0004532720782531019
+    },
+    {
+      "feature": "PaperlessBilling",
+      "importance_mean": 0.0021075202149371417,
+      "importance_std": 0.0017111295178562805
+    }
+  ],
+  "logistic_regression_coefficients": {
+    "strongest_increase_churn": {
+      "InternetService_Fiber optic": 1.076,
+      "Contract_Month-to-month": 0.687,
+      "HasInternet": 0.538,
+      "NumAddOnServices": 0.414,
+      "MultipleLines_Yes": 0.314,
+      "StreamingMovies_Yes": 0.301,
+      "StreamingTV_Yes": 0.287,
+      "IsNewCustomer": 0.26
+    },
+    "strongest_decrease_churn": {
+      "InternetService_DSL": -1.039,
+      "Contract_Two year": -0.871,
+      "MonthlyCharges": -0.779,
+      "AvgMonthlySpend": -0.77,
+      "tenure": -0.732,
+      "PhoneService_No": -0.33,
+      "MultipleLines_No phone service": -0.33,
+      "PaperlessBilling_No": -0.288
+    }
+  },
+  "risk_tier_validation": [
+    {
+      "RiskLevel": "Low",
+      "customers": 3011,
+      "churned": 147,
+      "churn_rate": 0.04882098970441714
+    },
+    {
+      "RiskLevel": "Medium",
+      "customers": 1554,
+      "churned": 334,
+      "churn_rate": 0.21492921492921493
+    },
+    {
+      "RiskLevel": "High",
+      "customers": 2478,
+      "churned": 1388,
+      "churn_rate": 0.5601291364003228
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+segment,customers,churned,churn_rate_pct,avg_monthly_charge,avg_tenure
+1. New month-to-month (<=12m),1994,1024,51.35,58.22,4.5
+2. Established month-to-month,1881,631,33.55,75.07,32.4
+3. Contract - high spend (>=$70),1487,163,10.96,94.05,57.2
+4. Contract - standard spend,1681,51,3.03,35.08,43.4

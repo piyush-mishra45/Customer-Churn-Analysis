@@ -1,0 +1,104 @@
+{
+  "rows_raw": 7043,
+  "columns_raw": 21,
+  "missing_values_before": {},
+  "total_charges": {
+    "non_numeric_or_blank_before": 11,
+    "imputed_as_zero_new_customers": 11,
+    "imputed_as_tenure_x_monthly": 0,
+    "example_raw_values": [
+      "''",
+      "''",
+      "''"
+    ]
+  },
+  "duplicates_removed": {
+    "full_row": 0,
+    "duplicate_customer_id": 0
+  },
+  "missing_values_after": {},
+  "consistency_checks": {
+    "phone_service_no_but_multiplelines_not_nophone": 0,
+    "no_internet_but_addon_not_nointernet": 0,
+    "internet_but_addon_says_no_internet": 0,
+    "tenure_zero_but_positive_total_charges": 0,
+    "tenure_positive_but_zero_total_charges": 0,
+    "total_charges_below_monthly_charges_with_tenure_over_1": 0,
+    "senior_citizen_not_binary": 0,
+    "tenure_outside_0_72": 0,
+    "non_positive_monthly_charges": 0,
+    "info_total_vs_tenure_x_monthly_gt_25pct_drift": 27
+  },
+  "outliers_iqr": {
+    "tenure": {
+      "lower_fence": -60.0,
+      "upper_fence": 124.0,
+      "n_outliers": 0,
+      "min": 0.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "lower_fence": -46.02,
+      "upper_fence": 171.38,
+      "n_outliers": 0,
+      "min": 18.25,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "lower_fence": -4683.52,
+      "upper_fence": 8868.67,
+      "n_outliers": 0,
+      "min": 0.0,
+      "max": 8684.8
+    }
+  },
+  "dtypes": {
+    "customerID": "object",
+    "gender": "object",
+    "SeniorCitizen": "int64",
+    "Partner": "object",
+    "Dependents": "object",
+    "tenure": "int64",
+    "PhoneService": "object",
+    "MultipleLines": "object",
+    "InternetService": "object",
+    "OnlineSecurity": "object",
+    "OnlineBackup": "object",
+    "DeviceProtection": "object",
+    "TechSupport": "object",
+    "StreamingTV": "object",
+    "StreamingMovies": "object",
+    "Contract": "object",
+    "PaperlessBilling": "object",
+    "PaymentMethod": "object",
+    "MonthlyCharges": "float64",
+    "TotalCharges": "float64",
+    "Churn": "object",
+    "ChurnFlag": "int64",
+    "TenureGroup": "object",
+    "MonthlyChargesBand": "object",
+    "SeniorCitizenLabel": "str",
+    "CustomerSegment": "str"
+  },
+  "rows_clean": 7043,
+  "columns_clean": 26,
+  "churn_counts": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "validation": {
+    "rows": 7043,
+    "columns": 21,
+    "errors": [],
+    "warnings": [],
+    "passed": true
+  },
+  "shape_raw": [
+    7043,
+    21
+  ],
+  "shape_clean": [
+    7043,
+    26
+  ]
+}

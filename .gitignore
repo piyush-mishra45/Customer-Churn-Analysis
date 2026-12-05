@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+# Logs and local databases
+logs/
+*.log
+data/processed/*.sqlite
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Large or generated binaries you may not want in git (regenerate with `python main.py`)
+# models/*.joblib
+# Power BI cache
+*.pbix.bak

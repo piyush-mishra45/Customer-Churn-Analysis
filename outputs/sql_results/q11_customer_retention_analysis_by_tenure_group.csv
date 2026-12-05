@@ -1,0 +1,5 @@
+TenureGroup,customers,retained,retention_rate_pct,churn_rate_pct
+0-12 months,2186,1149,52.56,47.44
+13-24 months,1024,730,71.29,28.71
+25-48 months,1594,1269,79.61,20.39
+49-72 months,2239,2026,90.49,9.51

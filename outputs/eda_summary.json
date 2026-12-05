@@ -1,0 +1,741 @@
+{
+  "kpis": {
+    "total_customers": 7043,
+    "churned_customers": 1869,
+    "retained_customers": 5174,
+    "churn_rate": 0.2653698707936959,
+    "avg_monthly_charges": 64.76169246059918,
+    "avg_tenure": 32.37114865824223
+  },
+  "revenue": {
+    "monthly_revenue_total": 456116.6,
+    "monthly_revenue_churned": 139130.85,
+    "share_of_monthly_revenue_churned": 0.3050335155528214,
+    "avg_monthly_charges_churned": 74.44133226324237,
+    "avg_monthly_charges_retained": 61.26512369540008,
+    "annualised_revenue_churned": 1669570.2000000002
+  },
+  "tenure": {
+    "avg_tenure_churned": 17.979133226324237,
+    "avg_tenure_retained": 37.56996521066873,
+    "median_tenure_churned": 10.0,
+    "median_tenure_retained": 38.0,
+    "churn_rate_first_12_months": 0.47438243366880145,
+    "churn_rate_after_12_months": 0.17129915585752523,
+    "share_of_churners_in_first_12_months": 0.5548421615837347
+  },
+  "internet_subscribers_support_effect": {
+    "TechSupport": {
+      "yes": 0.15166340508806261,
+      "no": 0.4163547365390153
+    },
+    "OnlineSecurity": {
+      "yes": 0.14611193660227836,
+      "no": 0.4176672384219554
+    }
+  },
+  "autopay": {
+    "autopay_churn_rate": 0.1598173515981735,
+    "non_autopay_churn_rate": 0.34674377671611767
+  },
+  "tables": {
+    "gender": [
+      {
+        "gender": "Female",
+        "customers": 3488,
+        "churned": 939,
+        "avg_monthly_charges": 65.2042,
+        "retained": 2549,
+        "churn_rate": 0.2692,
+        "share_of_customers": 0.4952,
+        "share_of_churners": 0.5024
+      },
+      {
+        "gender": "Male",
+        "customers": 3555,
+        "churned": 930,
+        "avg_monthly_charges": 64.3275,
+        "retained": 2625,
+        "churn_rate": 0.2616,
+        "share_of_customers": 0.5048,
+        "share_of_churners": 0.4976
+      }
+    ],
+    "SeniorCitizenLabel": [
+      {
+        "SeniorCitizenLabel": "Non-Senior",
+        "customers": 5901,
+        "churned": 1393,
+        "avg_monthly_charges": 61.8474,
+        "retained": 4508,
+        "churn_rate": 0.2361,
+        "share_of_customers": 0.8379,
+        "share_of_churners": 0.7453
+      },
+      {
+        "SeniorCitizenLabel": "Senior",
+        "customers": 1142,
+        "churned": 476,
+        "avg_monthly_charges": 79.8204,
+        "retained": 666,
+        "churn_rate": 0.4168,
+        "share_of_customers": 0.1621,
+        "share_of_churners": 0.2547
+      }
+    ],
+    "Partner": [
+      {
+        "Partner": "No",
+        "customers": 3641,
+        "churned": 1200,
+        "avg_monthly_charges": 61.945,
+        "retained": 2441,
+        "churn_rate": 0.3296,
+        "share_of_customers": 0.517,
+        "share_of_churners": 0.6421
+      },
+      {
+        "Partner": "Yes",
+        "customers": 3402,
+        "churned": 669,
+        "avg_monthly_charges": 67.7763,
+        "retained": 2733,
+        "churn_rate": 0.1966,
+        "share_of_customers": 0.483,
+        "share_of_churners": 0.3579
+      }
+    ],
+    "Dependents": [
+      {
+        "Dependents": "No",
+        "customers": 4933,
+        "churned": 1543,
+        "avg_monthly_charges": 67.0028,
+        "retained": 3390,
+        "churn_rate": 0.3128,
+        "share_of_customers": 0.7004,
+        "share_of_churners": 0.8256
+      },
+      {
+        "Dependents": "Yes",
+        "customers": 2110,
+        "churned": 326,
+        "avg_monthly_charges": 59.5222,
+        "retained": 1784,
+        "churn_rate": 0.1545,
+        "share_of_customers": 0.2996,
+        "share_of_churners": 0.1744
+      }
+    ],
+    "PhoneService": [
+      {
+        "PhoneService": "No",
+        "customers": 682,
+        "churned": 170,
+        "avg_monthly_charges": 42.0286,
+        "retained": 512,
+        "churn_rate": 0.2493,
+        "share_of_customers": 0.0968,
+        "share_of_churners": 0.091
+      },
+      {
+        "PhoneService": "Yes",
+        "customers": 6361,
+        "churned": 1699,
+        "avg_monthly_charges": 67.199,
+        "retained": 4662,
+        "churn_rate": 0.2671,
+        "share_of_customers": 0.9032,
+        "share_of_churners": 0.909
+      }
+    ],
+    "MultipleLines": [
+      {
+        "MultipleLines": "No",
+        "customers": 3390,
+        "churned": 849,
+        "avg_monthly_charges": 54.1951,
+        "retained": 2541,
+        "churn_rate": 0.2504,
+        "share_of_customers": 0.4813,
+        "share_of_churners": 0.4543
+      },
+      {
+        "MultipleLines": "No phone service",
+        "customers": 682,
+        "churned": 170,
+        "avg_monthly_charges": 42.0286,
+        "retained": 512,
+        "churn_rate": 0.2493,
+        "share_of_customers": 0.0968,
+        "share_of_churners": 0.091
+      },
+      {
+        "MultipleLines": "Yes",
+        "customers": 2971,
+        "churned": 850,
+        "avg_monthly_charges": 82.037,
+        "retained": 2121,
+        "churn_rate": 0.2861,
+        "share_of_customers": 0.4218,
+        "share_of_churners": 0.4548
+      }
+    ],
+    "InternetService": [
+      {
+        "InternetService": "DSL",
+        "customers": 2421,
+        "churned": 459,
+        "avg_monthly_charges": 58.1022,
+        "retained": 1962,
+        "churn_rate": 0.1896,
+        "share_of_customers": 0.3437,
+        "share_of_churners": 0.2456
+      },
+      {
+        "InternetService": "Fiber optic",
+        "customers": 3096,
+        "churned": 1297,
+        "avg_monthly_charges": 91.5001,
+        "retained": 1799,
+        "churn_rate": 0.4189,
+        "share_of_customers": 0.4396,
+        "share_of_churners": 0.694
+      },
+      {
+        "InternetService": "No",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      }
+    ],
+    "OnlineSecurity": [
+      {
+        "OnlineSecurity": "No",
+        "customers": 3498,
+        "churned": 1461,
+        "avg_monthly_charges": 75.6931,
+        "retained": 2037,
+        "churn_rate": 0.4177,
+        "share_of_customers": 0.4967,
+        "share_of_churners": 0.7817
+      },
+      {
+        "OnlineSecurity": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      },
+      {
+        "OnlineSecurity": "Yes",
+        "customers": 2019,
+        "churned": 295,
+        "avg_monthly_charges": 78.8387,
+        "retained": 1724,
+        "churn_rate": 0.1461,
+        "share_of_customers": 0.2867,
+        "share_of_churners": 0.1578
+      }
+    ],
+    "OnlineBackup": [
+      {
+        "OnlineBackup": "No",
+        "customers": 3088,
+        "churned": 1233,
+        "avg_monthly_charges": 71.938,
+        "retained": 1855,
+        "churn_rate": 0.3993,
+        "share_of_customers": 0.4384,
+        "share_of_churners": 0.6597
+      },
+      {
+        "OnlineBackup": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      },
+      {
+        "OnlineBackup": "Yes",
+        "customers": 2429,
+        "churned": 523,
+        "avg_monthly_charges": 83.0816,
+        "retained": 1906,
+        "churn_rate": 0.2153,
+        "share_of_customers": 0.3449,
+        "share_of_churners": 0.2798
+      }
+    ],
+    "DeviceProtection": [
+      {
+        "DeviceProtection": "No",
+        "customers": 3095,
+        "churned": 1211,
+        "avg_monthly_charges": 70.6011,
+        "retained": 1884,
+        "churn_rate": 0.3913,
+        "share_of_customers": 0.4394,
+        "share_of_churners": 0.6479
+      },
+      {
+        "DeviceProtection": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      },
+      {
+        "DeviceProtection": "Yes",
+        "customers": 2422,
+        "churned": 545,
+        "avg_monthly_charges": 84.8223,
+        "retained": 1877,
+        "churn_rate": 0.225,
+        "share_of_customers": 0.3439,
+        "share_of_churners": 0.2916
+      }
+    ],
+    "TechSupport": [
+      {
+        "TechSupport": "No",
+        "customers": 3473,
+        "churned": 1446,
+        "avg_monthly_charges": 74.5867,
+        "retained": 2027,
+        "churn_rate": 0.4164,
+        "share_of_customers": 0.4931,
+        "share_of_churners": 0.7737
+      },
+      {
+        "TechSupport": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      },
+      {
+        "TechSupport": "Yes",
+        "customers": 2044,
+        "churned": 310,
+        "avg_monthly_charges": 80.6801,
+        "retained": 1734,
+        "churn_rate": 0.1517,
+        "share_of_customers": 0.2902,
+        "share_of_churners": 0.1659
+      }
+    ],
+    "StreamingTV": [
+      {
+        "StreamingTV": "No",
+        "customers": 2810,
+        "churned": 942,
+        "avg_monthly_charges": 65.3877,
+        "retained": 1868,
+        "churn_rate": 0.3352,
+        "share_of_customers": 0.399,
+        "share_of_churners": 0.504
+      },
+      {
+        "StreamingTV": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      },
+      {
+        "StreamingTV": "Yes",
+        "customers": 2707,
+        "churned": 814,
+        "avg_monthly_charges": 88.7367,
+        "retained": 1893,
+        "churn_rate": 0.3007,
+        "share_of_customers": 0.3844,
+        "share_of_churners": 0.4355
+      }
+    ],
+    "StreamingMovies": [
+      {
+        "StreamingMovies": "No",
+        "customers": 2785,
+        "churned": 938,
+        "avg_monthly_charges": 65.4341,
+        "retained": 1847,
+        "churn_rate": 0.3368,
+        "share_of_customers": 0.3954,
+        "share_of_churners": 0.5019
+      },
+      {
+        "StreamingMovies": "No internet service",
+        "customers": 1526,
+        "churned": 113,
+        "avg_monthly_charges": 21.0792,
+        "retained": 1413,
+        "churn_rate": 0.074,
+        "share_of_customers": 0.2167,
+        "share_of_churners": 0.0605
+      },
+      {
+        "StreamingMovies": "Yes",
+        "customers": 2732,
+        "churned": 818,
+        "avg_monthly_charges": 88.4757,
+        "retained": 1914,
+        "churn_rate": 0.2994,
+        "share_of_customers": 0.3879,
+        "share_of_churners": 0.4377
+      }
+    ],
+    "Contract": [
+      {
+        "Contract": "Month-to-month",
+        "customers": 3875,
+        "churned": 1655,
+        "avg_monthly_charges": 66.3985,
+        "retained": 2220,
+        "churn_rate": 0.4271,
+        "share_of_customers": 0.5502,
+        "share_of_churners": 0.8855
+      },
+      {
+        "Contract": "One year",
+        "customers": 1473,
+        "churned": 166,
+        "avg_monthly_charges": 65.0486,
+        "retained": 1307,
+        "churn_rate": 0.1127,
+        "share_of_customers": 0.2091,
+        "share_of_churners": 0.0888
+      },
+      {
+        "Contract": "Two year",
+        "customers": 1695,
+        "churned": 48,
+        "avg_monthly_charges": 60.7704,
+        "retained": 1647,
+        "churn_rate": 0.0283,
+        "share_of_customers": 0.2407,
+        "share_of_churners": 0.0257
+      }
+    ],
+    "PaperlessBilling": [
+      {
+        "PaperlessBilling": "No",
+        "customers": 2872,
+        "churned": 469,
+        "avg_monthly_charges": 51.993,
+        "retained": 2403,
+        "churn_rate": 0.1633,
+        "share_of_customers": 0.4078,
+        "share_of_churners": 0.2509
+      },
+      {
+        "PaperlessBilling": "Yes",
+        "customers": 4171,
+        "churned": 1400,
+        "avg_monthly_charges": 73.5538,
+        "retained": 2771,
+        "churn_rate": 0.3357,
+        "share_of_customers": 0.5922,
+        "share_of_churners": 0.7491
+      }
+    ],
+    "PaymentMethod": [
+      {
+        "PaymentMethod": "Bank transfer (automatic)",
+        "customers": 1544,
+        "churned": 258,
+        "avg_monthly_charges": 67.1926,
+        "retained": 1286,
+        "churn_rate": 0.1671,
+        "share_of_customers": 0.2192,
+        "share_of_churners": 0.138
+      },
+      {
+        "PaymentMethod": "Credit card (automatic)",
+        "customers": 1522,
+        "churned": 232,
+        "avg_monthly_charges": 66.5124,
+        "retained": 1290,
+        "churn_rate": 0.1524,
+        "share_of_customers": 0.2161,
+        "share_of_churners": 0.1241
+      },
+      {
+        "PaymentMethod": "Electronic check",
+        "customers": 2365,
+        "churned": 1071,
+        "avg_monthly_charges": 76.2558,
+        "retained": 1294,
+        "churn_rate": 0.4529,
+        "share_of_customers": 0.3358,
+        "share_of_churners": 0.573
+      },
+      {
+        "PaymentMethod": "Mailed check",
+        "customers": 1612,
+        "churned": 308,
+        "avg_monthly_charges": 43.9171,
+        "retained": 1304,
+        "churn_rate": 0.1911,
+        "share_of_customers": 0.2289,
+        "share_of_churners": 0.1648
+      }
+    ],
+    "TenureGroup": [
+      {
+        "TenureGroup": "0-12 months",
+        "customers": 2186,
+        "churned": 1037,
+        "avg_monthly_charges": 56.0978,
+        "retained": 1149,
+        "churn_rate": 0.4744,
+        "share_of_customers": 0.3104,
+        "share_of_churners": 0.5548
+      },
+      {
+        "TenureGroup": "13-24 months",
+        "customers": 1024,
+        "churned": 294,
+        "avg_monthly_charges": 61.3573,
+        "retained": 730,
+        "churn_rate": 0.2871,
+        "share_of_customers": 0.1454,
+        "share_of_churners": 0.1573
+      },
+      {
+        "TenureGroup": "25-48 months",
+        "customers": 1594,
+        "churned": 325,
+        "avg_monthly_charges": 65.9306,
+        "retained": 1269,
+        "churn_rate": 0.2039,
+        "share_of_customers": 0.2263,
+        "share_of_churners": 0.1739
+      },
+      {
+        "TenureGroup": "49-72 months",
+        "customers": 2239,
+        "churned": 213,
+        "avg_monthly_charges": 73.9454,
+        "retained": 2026,
+        "churn_rate": 0.0951,
+        "share_of_customers": 0.3179,
+        "share_of_churners": 0.114
+      }
+    ],
+    "MonthlyChargesBand": [
+      {
+        "MonthlyChargesBand": "1. Low (<$35)",
+        "customers": 1731,
+        "churned": 188,
+        "avg_monthly_charges": 21.9972,
+        "retained": 1543,
+        "churn_rate": 0.1086,
+        "share_of_customers": 0.2458,
+        "share_of_churners": 0.1006
+      },
+      {
+        "MonthlyChargesBand": "2. Medium ($35-70)",
+        "customers": 1721,
+        "churned": 407,
+        "avg_monthly_charges": 54.7223,
+        "retained": 1314,
+        "churn_rate": 0.2365,
+        "share_of_customers": 0.2444,
+        "share_of_churners": 0.2178
+      },
+      {
+        "MonthlyChargesBand": "3. High ($70-90)",
+        "customers": 1847,
+        "churned": 701,
+        "avg_monthly_charges": 79.9896,
+        "retained": 1146,
+        "churn_rate": 0.3795,
+        "share_of_customers": 0.2622,
+        "share_of_churners": 0.3751
+      },
+      {
+        "MonthlyChargesBand": "4. Very high ($90+)",
+        "customers": 1744,
+        "churned": 573,
+        "avg_monthly_charges": 100.9871,
+        "retained": 1171,
+        "churn_rate": 0.3286,
+        "share_of_customers": 0.2476,
+        "share_of_churners": 0.3066
+      }
+    ],
+    "CustomerSegment": [
+      {
+        "CustomerSegment": "1. New month-to-month (<=12m)",
+        "customers": 1994,
+        "churned": 1024,
+        "avg_monthly_charges": 58.2179,
+        "retained": 970,
+        "churn_rate": 0.5135,
+        "share_of_customers": 0.2831,
+        "share_of_churners": 0.5479
+      },
+      {
+        "CustomerSegment": "2. Established month-to-month",
+        "customers": 1881,
+        "churned": 631,
+        "avg_monthly_charges": 75.0705,
+        "retained": 1250,
+        "churn_rate": 0.3355,
+        "share_of_customers": 0.2671,
+        "share_of_churners": 0.3376
+      },
+      {
+        "CustomerSegment": "3. Contract - high spend (>=$70)",
+        "customers": 1487,
+        "churned": 163,
+        "avg_monthly_charges": 94.0467,
+        "retained": 1324,
+        "churn_rate": 0.1096,
+        "share_of_customers": 0.2111,
+        "share_of_churners": 0.0872
+      },
+      {
+        "CustomerSegment": "4. Contract - standard spend",
+        "customers": 1681,
+        "churned": 51,
+        "avg_monthly_charges": 35.0833,
+        "retained": 1630,
+        "churn_rate": 0.0303,
+        "share_of_customers": 0.2387,
+        "share_of_churners": 0.0273
+      }
+    ]
+  },
+  "top_risk_segments": [
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "Fiber optic",
+      "PaymentMethod": "Electronic check",
+      "customers": 1307,
+      "churned": 789,
+      "churn_rate": 0.6037
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "Fiber optic",
+      "PaymentMethod": "Mailed check",
+      "customers": 201,
+      "churned": 102,
+      "churn_rate": 0.5075
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "Fiber optic",
+      "PaymentMethod": "Bank transfer (automatic)",
+      "customers": 327,
+      "churned": 149,
+      "churn_rate": 0.4557
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "Fiber optic",
+      "PaymentMethod": "Credit card (automatic)",
+      "customers": 293,
+      "churned": 122,
+      "churn_rate": 0.4164
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "DSL",
+      "PaymentMethod": "Electronic check",
+      "customers": 474,
+      "churned": 192,
+      "churn_rate": 0.4051
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "DSL",
+      "PaymentMethod": "Mailed check",
+      "customers": 367,
+      "churned": 113,
+      "churn_rate": 0.3079
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "DSL",
+      "PaymentMethod": "Credit card (automatic)",
+      "customers": 185,
+      "churned": 50,
+      "churn_rate": 0.2703
+    },
+    {
+      "Contract": "One year",
+      "InternetService": "Fiber optic",
+      "PaymentMethod": "Electronic check",
+      "customers": 196,
+      "churned": 51,
+      "churn_rate": 0.2602
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "No",
+      "PaymentMethod": "Mailed check",
+      "customers": 325,
+      "churned": 67,
+      "churn_rate": 0.2062
+    },
+    {
+      "Contract": "Month-to-month",
+      "InternetService": "No",
+      "PaymentMethod": "Bank transfer (automatic)",
+      "customers": 65,
+      "churned": 13,
+      "churn_rate": 0.2
+    }
+  ],
+  "month_to_month_share_of_churners": 0.8855002675227395,
+  "figures": [
+    "01_churn_distribution.png",
+    "02_customer_distribution.png",
+    "03_churn_by_gender.png",
+    "04_churn_by_senior_citizen.png",
+    "05_churn_by_contract.png",
+    "06_churn_by_payment_method.png",
+    "07_churn_by_internet_service.png",
+    "08_churn_by_tenure_group.png",
+    "09_churn_by_monthly_charges_band.png",
+    "12_churn_by_partner.png",
+    "13_churn_by_dependents.png",
+    "14_churn_by_online_security.png",
+    "15_churn_by_tech_support.png",
+    "08b_tenure_distribution.png",
+    "10_churn_by_monthly_charges.png",
+    "11_churn_by_total_charges.png",
+    "16_boxplots_numeric_by_churn.png",
+    "17_churn_rate_continuous_bins.png",
+    "18_correlation_heatmap_numeric.png",
+    "19_correlation_with_churn.png",
+    "20_correlation_heatmap_encoded.png",
+    "21_insight_churn_heatmaps.png",
+    "22_insight_segments_and_revenue.png",
+    "23_insight_high_risk_segments.png",
+    "24_insight_protection_services.png"
+  ]
+}
